@@ -7,8 +7,8 @@ Use the sidebar on the right to navigate to a specific page or game location, po
 ### Wild RNG Spots
 
 - For Gen 6 games the spots were picked based on where the tinyMT advances are the slowest. 
-The pictures provided for this are all obtained by myself (except for the Friend Safari one), and the research is courtesy of the PokemonRNG discord team!
+The pictures provided for this are all obtained by SexyMalasada, and the research is courtesy of the PokemonRNG discord team & SexyMalasada!
 
 - For Gen 7 games the spots were picked based on where the lowest NPC count could be achieved.
-All pictures, USUM locations & values, and a few SM locations & values were all obtained by myself after doing extensive testing; most of the SM locations and values' research are also courtesy of the PokemonRNG discord team.<br>
+All pictures, USUM locations & values, and a few SM locations & values were all obtained by SexyMalasada after doing extensive testing; most of the SM locations and values' research are also courtesy of the PokemonRNG discord team.<br>
 The values displayed should reflect the default ones in [3DSRNGTool](https://github.com/wwwwwwzx/3DSRNGTool).
