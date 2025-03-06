@@ -2,12 +2,12 @@ Here you can find a list of all the 'Final Screens' for Static, Gift & Roamer RN
 
 Standard [Offset](https://github.com/Wi-Fi-Labs/Labs-Guides/blob/main/GEN%203/Guides/Gen3MiscRNG.md#offset) values for each one are listed, with notes where applicable.
 
-- [RSE Static](https://github.com/Wi-Fi-Labs/Labs-Guides/wiki/FRLG-Static-Gift-RNG#rse-static-pokemon)
-- [Emerald Static](https://github.com/Wi-Fi-Labs/Labs-Guides/wiki/FRLG-Static-Gift-RNG#emerald-static-pokemon)
-- [RSE Roamer](https://github.com/Wi-Fi-Labs/Labs-Guides/wiki/FRLG-Static-Gift-RNG#rse-roamer-pokemon)
-- [RSE Gift](https://github.com/Wi-Fi-Labs/Labs-Guides/wiki/FRLG-Static-Gift-RNG#rse-gift-pokemon)
+- [RSE Static](https://github.com/Wi-Fi-Labs/Labs-Guides/wiki/RSE-Static-Gift-RNG#rse-static-pokemon)
+- [Emerald Static](https://github.com/Wi-Fi-Labs/Labs-Guides/wiki/RSE-Static-Gift-RNG#emerald-static-pokemon)
+- [RSE Roamer](https://github.com/Wi-Fi-Labs/Labs-Guides/wiki/RSE-Static-Gift-RNG#rse-roamer-pokemon)
+- [RSE Gift](https://github.com/Wi-Fi-Labs/Labs-Guides/wiki/RSE-Static-Gift-RNG#rse-gift-pokemon)
 
-# RSE Static Pokémon
+# RSE Static Pokemon
 ## Kecleon
 ![](https://raw.githubusercontent.com/Wi-Fi-Labs/Labs-Guides/main/GEN%203/Images/RSEStatic1.png)
 
@@ -62,7 +62,7 @@ Standard [Offset](https://github.com/Wi-Fi-Labs/Labs-Guides/blob/main/GEN%203/Gu
 
 - **RSE Offset:** 404
 
-# Emerald Static Pokémon
+# Emerald Static Pokemon
 ## Sudowoodo
 ![](https://raw.githubusercontent.com/Wi-Fi-Labs/Labs-Guides/main/GEN%203/Images/RSEStatic10.png)
 
@@ -99,7 +99,7 @@ Standard [Offset](https://github.com/Wi-Fi-Labs/Labs-Guides/blob/main/GEN%203/Gu
 - **Emerald Offset:** 500
 
 
-# RSE Roamer Pokémon
+# RSE Roamer Pokemon
 ## Latios / Latias (Ruby / Sapphire)
 ![](https://raw.githubusercontent.com/Wi-Fi-Labs/Labs-Guides/main/GEN%203/Images/RSERoamer1.png)
 
@@ -111,7 +111,7 @@ Standard [Offset](https://github.com/Wi-Fi-Labs/Labs-Guides/blob/main/GEN%203/Gu
 - **Offset:** 2
 
 
-# RSE Gift Pokémon
+# RSE Gift Pokemon
 ## Starters
 ![](https://raw.githubusercontent.com/Wi-Fi-Labs/Labs-Guides/main/GEN%203/Images/RSEGift1.png)
 

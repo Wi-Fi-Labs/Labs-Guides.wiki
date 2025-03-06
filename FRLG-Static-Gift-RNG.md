@@ -6,7 +6,7 @@ Standard [Offset](https://github.com/Wi-Fi-Labs/Labs-Guides/blob/main/GEN%203/Gu
 - [FRLG Roamer](https://github.com/Wi-Fi-Labs/Labs-Guides/wiki/FRLG-Static-Gift-RNG#frlg-roamer-pokemon)
 - [FRLG Gift](https://github.com/Wi-Fi-Labs/Labs-Guides/wiki/FRLG-Static-Gift-RNG#frlg-gift-pokemon)
 
-# FRLG Static Pokémon
+# FRLG Static Pokemon
 ## Snorlax
 ![](https://raw.githubusercontent.com/Wi-Fi-Labs/Labs-Guides/main/GEN%203/Images/FRLGStatic1.png)
 
@@ -63,16 +63,16 @@ _Moltres is generated once it's it's first interacted with instead of when the b
 
 - **Offset:** 500
 
-# FRLG Roamer Pokémon
+# FRLG Roamer Pokemon
 ## Legendary Beasts (Raikou / Entei / Suicune)
 ![](https://raw.githubusercontent.com/Wi-Fi-Labs/Labs-Guides/main/GEN%203/Images/FRLGRoamer.png)
 
 - **Offset:** 4
 
-_The Legendary Beast you get will be the one that has the type advantage over your Starter Pokémon._<br>
-_Inside the Pokémon Network Center the RNG advances 2 by 2, so plan accordingly._
+_The Legendary Beast you get will be the one that has the type advantage over your Starter Pokemon._<br>
+_Inside the Pokemon Network Center the RNG advances 2 by 2, so plan accordingly._
 
-# FRLG Gift Pokémon
+# FRLG Gift Pokemon
 ## Starters
 ![](https://raw.githubusercontent.com/Wi-Fi-Labs/Labs-Guides/main/GEN%203/Images/FRLGGift1.png)
 
@@ -83,7 +83,7 @@ _Inside the Pokémon Network Center the RNG advances 2 by 2, so plan accordingly.
 
 - **Offset:** 4
 
-_Inside this Pokémon Center the RNG advances 2 by 2, so plan accordingly._
+_Inside this Pokemon Center the RNG advances 2 by 2, so plan accordingly._
 
 ## Fossil
 ![](https://raw.githubusercontent.com/Wi-Fi-Labs/Labs-Guides/main/GEN%203/Images/FRLGGift3.png)
