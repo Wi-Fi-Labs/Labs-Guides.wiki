@@ -2,9 +2,9 @@ Here you can find a list of all the 'Final Screens' for Static, Gift & Roamer RN
 
 Standard [Offset](https://github.com/Wi-Fi-Labs/Labs-Guides/blob/main/GEN%203/Guides/Gen3MiscRNG.md#offset) values for each one are listed, with notes where applicable.
 
-- [FRLG Static](https://github.com/Wi-Fi-Labs/Labs-Guides/wiki/FRLG-Static-Gift-RNG#FRLG-Static-Pokemon)
-- [FRLG Roamer](https://github.com/Wi-Fi-Labs/Labs-Guides/wiki/FRLG-Static-Gift-RNG#FRLG-Roamer-Pokemon)
-- [FRLG Gift](https://github.com/Wi-Fi-Labs/Labs-Guides/wiki/FRLG-Static-Gift-RNG#FRLG-Gift-Pokemon)
+- [FRLG Static](https://github.com/Wi-Fi-Labs/Labs-Guides/wiki/FRLG-Static-Gift-RNG#frlg-static-pokemon)
+- [FRLG Roamer](https://github.com/Wi-Fi-Labs/Labs-Guides/wiki/FRLG-Static-Gift-RNG#frlg-roamer-pokemon)
+- [FRLG Gift](https://github.com/Wi-Fi-Labs/Labs-Guides/wiki/FRLG-Static-Gift-RNG#frlg-gift-pokemon)
 
 # FRLG Static Pokémon
 ## Snorlax

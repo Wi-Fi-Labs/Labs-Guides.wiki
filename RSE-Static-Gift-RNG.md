@@ -2,10 +2,10 @@ Here you can find a list of all the 'Final Screens' for Static, Gift & Roamer RN
 
 Standard [Offset](https://github.com/Wi-Fi-Labs/Labs-Guides/blob/main/GEN%203/Guides/Gen3MiscRNG.md#offset) values for each one are listed, with notes where applicable.
 
-- [RSE Static](https://github.com/Wi-Fi-Labs/Labs-Guides/wiki/FRLG-Static-Gift-RNG#RSE-Static-Pokemon)
-- [Emerald Static](https://github.com/Wi-Fi-Labs/Labs-Guides/wiki/FRLG-Static-Gift-RNG#Emerald-Static-Pokemon)
-- [RSE Roamer](https://github.com/Wi-Fi-Labs/Labs-Guides/wiki/FRLG-Static-Gift-RNG#RSE-Roamer-Pokemon)
-- [RSE Gift](https://github.com/Wi-Fi-Labs/Labs-Guides/wiki/FRLG-Static-Gift-RNG#RSE-Gift-Pokemon)
+- [RSE Static](https://github.com/Wi-Fi-Labs/Labs-Guides/wiki/FRLG-Static-Gift-RNG#rse-static-pokemon)
+- [Emerald Static](https://github.com/Wi-Fi-Labs/Labs-Guides/wiki/FRLG-Static-Gift-RNG#emerald-static-pokemon)
+- [RSE Roamer](https://github.com/Wi-Fi-Labs/Labs-Guides/wiki/FRLG-Static-Gift-RNG#rse-roamer-pokemon)
+- [RSE Gift](https://github.com/Wi-Fi-Labs/Labs-Guides/wiki/FRLG-Static-Gift-RNG#rse-gift-pokemon)
 
 # RSE Static Pokémon
 ## Kecleon
