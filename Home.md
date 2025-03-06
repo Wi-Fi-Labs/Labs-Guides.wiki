@@ -1,5 +1,6 @@
 Here in this wiki you can find:
-- A text list of all the final screens' for RNG in 3DS Gens
+- A text list of all the Final Screens for RNG in 3DS Gens
+- Image lists of all the Final Screens for RNG in Gen 3 Games
 - Image lists of all suitable Wild RNG spots for all the Gen 6 & Gen 7 games.
 
 Use the sidebar on the right to navigate to a specific page or game location, position yourself in the corresponding spot and take note of all the setup values and information, cross-checking them with your RNG tool!
