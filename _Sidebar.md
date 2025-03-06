@@ -1,6 +1,16 @@
 [Home Page](https://github.com/Wi-Fi-Labs/Labs-Guides/wiki)
 
-[Final Screens for 3DS Gens RNG](https://github.com/Wi-Fi-Labs/Labs-Guides/wiki/Final-Screens-for-RNG-in-3DS-Generations)
+[Final Screens 3DS RNG](https://github.com/Wi-Fi-Labs/Labs-Guides/wiki/Final-Screens-3DS-RNG)
+
+<details>
+<summary><a href="https://github.com/Wi-Fi-Labs/Labs-Guides/wiki/Final-Screens-Gen3-RNG">Final Screens Gen 3 RNG</summary>
+<ul>
+<li><a href="https://github.com/Wi-Fi-Labs/Labs-Guides/wiki/RSE-Wild-RNG">RSE Wild RNG</li>
+<li><a href="https://github.com/Wi-Fi-Labs/Labs-Guides/wiki/FRLG-Wild-RNG">FRLG Wild RNG</li>
+<li><a href="https://github.com/Wi-Fi-Labs/Labs-Guides/wiki/RSE-Static-Gift-RNG">RSE Static / Roamer / Gift RNG</li>
+<li><a href="https://github.com/Wi-Fi-Labs/Labs-Guides/wiki/FRLG-Static-Gift-RNG">FRLG Static / Roamer / Gift RNG</li>
+</ul>
+</details>
 
 <details>
 <summary><a href="https://github.com/Wi-Fi-Labs/Labs-Guides/wiki/XY-Wild-RNG-Spots">XY Wild RNG Spots</summary>
@@ -36,7 +46,6 @@
 <li><a href="https://github.com/Wi-Fi-Labs/Labs-Guides/wiki/XY-Wild-RNG-Spots#victory-road">Victory Road</li>
 <li><a href="https://github.com/Wi-Fi-Labs/Labs-Guides/wiki/XY-Wild-RNG-Spots#friend-safari">Friend Safari</li>
 </ul>
-
 </details>
 
 <details>
