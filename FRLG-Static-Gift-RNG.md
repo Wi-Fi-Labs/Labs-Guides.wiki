@@ -110,6 +110,11 @@ _Inside this Pokemon Center the RNG advances 2 by 2, so plan accordingly._
 
 - **Offset:** 2
 
+## Game Corner Prizes
+![](https://raw.githubusercontent.com/Wi-Fi-Labs/Labs-Guides/main/GEN%203/Images/FRLGGift8.png)
+
+- **Offset:** 2
+
 
 
 
